@@ -1,2 +1,8 @@
 [build]
   publish = "."
+
+[[redirects]]
+  from = "https://tumainiloans.netlify.app/*"
+  to = "https://tumainiloans.co.ke/:splat"
+  status = 301
+  force = true
